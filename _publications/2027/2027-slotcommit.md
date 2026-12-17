@@ -9,8 +9,7 @@ cover:          /assets/images/covers/slotcommit.png
 abstract: >-
   SlotCommit learns, for each slot, when temporal consistency should begin: a slot's slot&ndash;slot contrastive term
   switches on only after its first learned activation, letting idle slots take on newly entering objects while
-  established representations stay consistent. On MOVi-C it raises idle-slot acquisition of new objects from 27.5% to
-  50.9%, and it improves over SlotContrast on MOVi-C, MOVi-E, and YouTube-VIS.
+  established representations stay consistent.
 authors:
 - Sieu Tran
 - Duc Nguyen
