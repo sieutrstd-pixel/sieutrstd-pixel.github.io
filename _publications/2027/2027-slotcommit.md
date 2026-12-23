@@ -17,5 +17,7 @@ authors:
 - Khoa Vo
 - Ngan Le
 links:
+  Project Page: https://uark-aicv.github.io/slotcommit/
+  arXiv: https://arxiv.org/abs/2612.35706
   OpenReview: https://openreview.net/forum?id=i0Au2NJZgv
 ---
